@@ -1,5 +1,6 @@
 # meu-primeiro-repo
-Meu primeiro repositorio na aula de PI ;)
 
-Alterando o repositório remotamente
+Meu primeiro repositório na aula de PI ;)
+
+alterando repositório localmente
 
